@@ -6,7 +6,7 @@
     "target": "esnext",
     "jsx": "react-jsx",
     "module": "preserve",
-    "moduleResolution": "bundler",
+    "moduleResolution": "Bundler",
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "moduleDetection": "force",
