@@ -39,7 +39,7 @@ Generate alt text for your images inside Sanity CMS. You can generate alt text o
 npm install sanity-plugin-alt-text-generator
 ```
 
-Requires a Sanity Studio on v5 or v6 with React 18 or 19. Sanity Studio v6 itself needs Node.js 22.12 or newer.
+Requires Sanity Studio v6 (6.27 or newer) or v7, with React 19.2 or newer. Studio v6 needs Node.js 22.12 or newer, and Studio v7 needs 22.21 or newer.
 
 ## Usage
 
