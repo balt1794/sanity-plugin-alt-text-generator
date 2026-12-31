@@ -1,3 +1,4 @@
+import '@sanity/ui/styles.css'
 import {definePlugin} from 'sanity'
 import type {AltTextGeneratorConfig} from './context'
 import {createAltTextGeneratorProvider} from './AltTextGeneratorProvider'
